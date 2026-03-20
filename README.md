@@ -1,1 +1,4 @@
-1x Banana
+2x Bananas
+A Cup of Spinach
+Secret Sauce
+1 tbsp Honey
